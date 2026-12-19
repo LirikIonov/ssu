@@ -1,0 +1,5 @@
+/* Keep wheel and trackpad scrolling inside the left navigation. */
+.md-sidebar--primary .md-sidebar__scrollwrap {
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+}
